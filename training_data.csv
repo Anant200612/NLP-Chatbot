@@ -1,0 +1,50 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+good morning,greeting
+what is ai,ai
+define ai,ai
+tell me about ai,ai
+what is machine learning,ml
+define machine learning,ml
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+how are you,greeting
+good evening,greeting
+good afternoon,greeting
+hey bot,greeting
+
+what is artificial intelligence,ai
+define artificial intelligence,ai
+explain ai,ai
+ai meaning,ai
+ai applications,ai
+ai uses,ai
+benefits of ai,ai
+future of ai,ai
+
+what is machine learning,ml
+define machine learning,ml
+explain machine learning,ml
+ml meaning,ml
+uses of machine learning,ml
+future of machine learning,ml
+
+what is data science,datascience
+define data science,datascience
+explain data science,datascience
+
+what is python,python
+define python,python
+python programming,python
+
+thanks,thanks
+thank you,thanks
+great,thanks
+awesome,thanks
+
+bye,goodbye
+see you,goodbye
+take care,goodbye

@@ -1,0 +1,1 @@
+Run: pip install -r requirements.txt -> python chatbot_model.py -> python app.py
